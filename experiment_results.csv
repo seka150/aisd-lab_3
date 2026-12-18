@@ -1,0 +1,109 @@
+array_size,input_type,algorithm,average_comparisons,average_copies,experiment_count
+1000,Random,Insertion Sort,251431,2000,100
+1000,Random,Shaker Sort,378538,747178,100
+1000,Random,Natural Merge Sort,27588.7,18280,100
+1000,Sorted,Insertion Sort,499500,2000,1
+1000,Sorted,Shaker Sort,999,0,1
+1000,Sorted,Natural Merge Sort,999,0,1
+1000,Reversed,Insertion Sort,999,2000,1
+1000,Reversed,Shaker Sort,499500,1.4985e+06,1
+1000,Reversed,Natural Merge Sort,25911,20000,1
+2000,Random,Insertion Sort,1.00137e+06,4000,100
+2000,Random,Shaker Sort,1.50987e+06,2.99884e+06,100
+2000,Random,Natural Merge Sort,60596,40120,100
+2000,Sorted,Insertion Sort,1.999e+06,4000,1
+2000,Sorted,Shaker Sort,1999,0,1
+2000,Sorted,Natural Merge Sort,1999,0,1
+2000,Reversed,Insertion Sort,1999,4000,1
+2000,Reversed,Shaker Sort,1.999e+06,5.997e+06,1
+2000,Reversed,Natural Merge Sort,56841,44000,1
+3000,Random,Insertion Sort,2.25252e+06,6000,100
+3000,Random,Shaker Sort,3.39427e+06,6.74686e+06,100
+3000,Random,Natural Merge Sort,98709.6,66000,100
+3000,Sorted,Insertion Sort,4.4985e+06,6000,1
+3000,Sorted,Shaker Sort,2999,0,1
+3000,Sorted,Natural Merge Sort,2999,0,1
+3000,Reversed,Insertion Sort,2999,6000,1
+3000,Reversed,Shaker Sort,4.4985e+06,1.34955e+07,1
+3000,Reversed,Natural Merge Sort,91803,72000,1
+4000,Random,Insertion Sort,4.00696e+06,8000,100
+4000,Random,Shaker Sort,6.0281e+06,1.1985e+07,100
+4000,Random,Natural Merge Sort,132875,88000,100
+4000,Sorted,Insertion Sort,7.998e+06,8000,1
+4000,Sorted,Shaker Sort,3999,0,1
+4000,Sorted,Natural Merge Sort,3999,0,1
+4000,Reversed,Insertion Sort,3999,8000,1
+4000,Reversed,Shaker Sort,7.998e+06,2.3994e+07,1
+4000,Reversed,Natural Merge Sort,123703,96000,1
+5000,Random,Insertion Sort,6.24768e+06,10000,100
+5000,Random,Shaker Sort,9.42381e+06,1.87642e+07,100
+5000,Random,Natural Merge Sort,179279,120000,100
+5000,Sorted,Insertion Sort,1.24975e+07,10000,1
+5000,Sorted,Shaker Sort,4999,0,1
+5000,Sorted,Natural Merge Sort,4999,0,1
+5000,Reversed,Insertion Sort,4999,10000,1
+5000,Reversed,Shaker Sort,1.24975e+07,3.74925e+07,1
+5000,Reversed,Natural Merge Sort,164777,130000,1
+6000,Random,Insertion Sort,9.01863e+06,12000,100
+6000,Random,Shaker Sort,1.35365e+07,2.69528e+07,100
+6000,Random,Natural Merge Sort,215422,144000,100
+6000,Sorted,Insertion Sort,1.7997e+07,12000,1
+6000,Sorted,Shaker Sort,5999,0,1
+6000,Sorted,Natural Merge Sort,5999,0,1
+6000,Reversed,Insertion Sort,5999,12000,1
+6000,Reversed,Shaker Sort,1.7997e+07,5.3991e+07,1
+6000,Reversed,Natural Merge Sort,198629,156000,1
+7000,Random,Insertion Sort,1.22428e+07,14000,100
+7000,Random,Shaker Sort,1.84559e+07,3.67818e+07,100
+7000,Random,Natural Merge Sort,252699,168000,100
+7000,Sorted,Insertion Sort,2.44965e+07,14000,1
+7000,Sorted,Shaker Sort,6999,0,1
+7000,Sorted,Natural Merge Sort,6999,0,1
+7000,Reversed,Insertion Sort,6999,14000,1
+7000,Reversed,Shaker Sort,2.44965e+07,7.34895e+07,1
+7000,Reversed,Natural Merge Sort,232601,182000,1
+8000,Random,Insertion Sort,1.60212e+07,16000,100
+8000,Random,Shaker Sort,2.40776e+07,4.7948e+07,100
+8000,Random,Natural Merge Sort,289790,192000,100
+8000,Sorted,Insertion Sort,3.1996e+07,16000,1
+8000,Sorted,Shaker Sort,7999,0,1
+8000,Sorted,Natural Merge Sort,7999,0,1
+8000,Reversed,Insertion Sort,7999,16000,1
+8000,Reversed,Shaker Sort,3.1996e+07,9.5988e+07,1
+8000,Reversed,Natural Merge Sort,267429,208000,1
+9000,Random,Insertion Sort,2.02616e+07,18000,100
+9000,Random,Shaker Sort,3.04569e+07,6.07279e+07,100
+9000,Random,Natural Merge Sort,350580,234000,100
+9000,Sorted,Insertion Sort,4.04955e+07,18000,1
+9000,Sorted,Shaker Sort,8999,0,1
+9000,Sorted,Natural Merge Sort,8999,0,1
+9000,Reversed,Insertion Sort,8999,18000,1
+9000,Reversed,Shaker Sort,4.04955e+07,1.21486e+08,1
+9000,Reversed,Natural Merge Sort,318791,252000,1
+10000,Random,Insertion Sort,2.5014e+07,20000,100
+10000,Random,Shaker Sort,3.75891e+07,7.49722e+07,100
+10000,Random,Natural Merge Sort,388604,260000,100
+10000,Sorted,Insertion Sort,4.9995e+07,20000,1
+10000,Sorted,Shaker Sort,9999,0,1
+10000,Sorted,Natural Merge Sort,9999,0,1
+10000,Reversed,Insertion Sort,9999,20000,1
+10000,Reversed,Shaker Sort,4.9995e+07,1.49985e+08,1
+10000,Reversed,Natural Merge Sort,354579,280000,1
+25000,Random,Insertion Sort,1.5623e+08,50000,100
+25000,Random,Shaker Sort,2.3478e+08,4.68841e+08,100
+25000,Random,Natural Merge Sort,1.0543e+06,700000,100
+25000,Sorted,Insertion Sort,3.12488e+08,50000,1
+25000,Sorted,Shaker Sort,24999,0,1
+25000,Sorted,Natural Merge Sort,24999,0,1
+25000,Reversed,Insertion Sort,24999,50000,1
+25000,Reversed,Shaker Sort,3.12488e+08,9.37462e+08,1
+25000,Reversed,Natural Merge Sort,953725,750000,1
+50000,Random,Insertion Sort,6.24785e+08,100000,100
+50000,Random,Shaker Sort,9.38669e+08,1.8757e+09,100
+50000,Random,Natural Merge Sort,2.25841e+06,1.5e+06,100
+50000,Sorted,Insertion Sort,1.24998e+09,100000,1
+50000,Sorted,Shaker Sort,49999,0,1
+50000,Sorted,Natural Merge Sort,49999,0,1
+50000,Reversed,Insertion Sort,49999,100000,1
+50000,Reversed,Shaker Sort,1.24998e+09,3.74992e+09,1
+50000,Reversed,Natural Merge Sort,2.03248e+06,1.6e+06,1

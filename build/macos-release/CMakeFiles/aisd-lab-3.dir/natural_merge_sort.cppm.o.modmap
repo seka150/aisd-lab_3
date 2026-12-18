@@ -1,0 +1,4 @@
+-x c++-module
+-fmodule-output="CMakeFiles/aisd-lab-3.dir/natural_merge_sort.pcm"
+-fmodule-file="std=CMakeFiles/@cmake_cxx_std@synth_0.dir/e887058ab83a.bmi"
+-fmodule-file="stats=CMakeFiles/aisd-lab-3.dir/stats.pcm"

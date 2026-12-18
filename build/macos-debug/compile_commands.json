@@ -1,0 +1,74 @@
+[
+{
+  "directory": "/Users/ekaterinap/Desktop/study/аисд/lab_3/build/macos-debug",
+  "command": "/opt/homebrew/opt/llvm/bin/clang++  -Wall -Wconversion -Wextra -Wpedantic -g -std=gnu++23 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk @CMakeFiles/aisd-lab-3.dir/main.cpp.o.modmap -o CMakeFiles/aisd-lab-3.dir/main.cpp.o -c /Users/ekaterinap/Desktop/study/аисд/lab_3/main.cpp",
+  "file": "/Users/ekaterinap/Desktop/study/аисд/lab_3/main.cpp",
+  "output": "/Users/ekaterinap/Desktop/study/аисд/lab_3/build/macos-debug/CMakeFiles/aisd-lab-3.dir/main.cpp.o"
+},
+{
+  "directory": "/Users/ekaterinap/Desktop/study/аисд/lab_3/build/macos-debug",
+  "command": "/opt/homebrew/opt/llvm/bin/clang++  -Wall -Wconversion -Wextra -Wpedantic -g -std=gnu++23 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk @CMakeFiles/aisd-lab-3.dir/node.cppm.o.modmap -o CMakeFiles/aisd-lab-3.dir/node.cppm.o -c /Users/ekaterinap/Desktop/study/аисд/lab_3/node.cppm",
+  "file": "/Users/ekaterinap/Desktop/study/аисд/lab_3/node.cppm",
+  "output": "/Users/ekaterinap/Desktop/study/аисд/lab_3/build/macos-debug/CMakeFiles/aisd-lab-3.dir/node.cppm.o"
+},
+{
+  "directory": "/Users/ekaterinap/Desktop/study/аисд/lab_3/build/macos-debug",
+  "command": "/opt/homebrew/opt/llvm/bin/clang++  -Wall -Wconversion -Wextra -Wpedantic -g -std=gnu++23 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk @CMakeFiles/aisd-lab-3.dir/linked_list.cppm.o.modmap -o CMakeFiles/aisd-lab-3.dir/linked_list.cppm.o -c /Users/ekaterinap/Desktop/study/аисд/lab_3/linked_list.cppm",
+  "file": "/Users/ekaterinap/Desktop/study/аисд/lab_3/linked_list.cppm",
+  "output": "/Users/ekaterinap/Desktop/study/аисд/lab_3/build/macos-debug/CMakeFiles/aisd-lab-3.dir/linked_list.cppm.o"
+},
+{
+  "directory": "/Users/ekaterinap/Desktop/study/аисд/lab_3/build/macos-debug",
+  "command": "/opt/homebrew/opt/llvm/bin/clang++  -Wall -Wconversion -Wextra -Wpedantic -g -std=gnu++23 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk @CMakeFiles/aisd-lab-3.dir/stats.cppm.o.modmap -o CMakeFiles/aisd-lab-3.dir/stats.cppm.o -c /Users/ekaterinap/Desktop/study/аисд/lab_3/stats.cppm",
+  "file": "/Users/ekaterinap/Desktop/study/аисд/lab_3/stats.cppm",
+  "output": "/Users/ekaterinap/Desktop/study/аисд/lab_3/build/macos-debug/CMakeFiles/aisd-lab-3.dir/stats.cppm.o"
+},
+{
+  "directory": "/Users/ekaterinap/Desktop/study/аисд/lab_3/build/macos-debug",
+  "command": "/opt/homebrew/opt/llvm/bin/clang++  -Wall -Wconversion -Wextra -Wpedantic -g -std=gnu++23 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk @CMakeFiles/aisd-lab-3.dir/insertion_sort.cppm.o.modmap -o CMakeFiles/aisd-lab-3.dir/insertion_sort.cppm.o -c /Users/ekaterinap/Desktop/study/аисд/lab_3/insertion_sort.cppm",
+  "file": "/Users/ekaterinap/Desktop/study/аисд/lab_3/insertion_sort.cppm",
+  "output": "/Users/ekaterinap/Desktop/study/аисд/lab_3/build/macos-debug/CMakeFiles/aisd-lab-3.dir/insertion_sort.cppm.o"
+},
+{
+  "directory": "/Users/ekaterinap/Desktop/study/аисд/lab_3/build/macos-debug",
+  "command": "/opt/homebrew/opt/llvm/bin/clang++  -Wall -Wconversion -Wextra -Wpedantic -g -std=gnu++23 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk @CMakeFiles/aisd-lab-3.dir/shaker_sort.cppm.o.modmap -o CMakeFiles/aisd-lab-3.dir/shaker_sort.cppm.o -c /Users/ekaterinap/Desktop/study/аисд/lab_3/shaker_sort.cppm",
+  "file": "/Users/ekaterinap/Desktop/study/аисд/lab_3/shaker_sort.cppm",
+  "output": "/Users/ekaterinap/Desktop/study/аисд/lab_3/build/macos-debug/CMakeFiles/aisd-lab-3.dir/shaker_sort.cppm.o"
+},
+{
+  "directory": "/Users/ekaterinap/Desktop/study/аисд/lab_3/build/macos-debug",
+  "command": "/opt/homebrew/opt/llvm/bin/clang++  -Wall -Wconversion -Wextra -Wpedantic -g -std=gnu++23 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk @CMakeFiles/aisd-lab-3.dir/natural_merge_sort.cppm.o.modmap -o CMakeFiles/aisd-lab-3.dir/natural_merge_sort.cppm.o -c /Users/ekaterinap/Desktop/study/аисд/lab_3/natural_merge_sort.cppm",
+  "file": "/Users/ekaterinap/Desktop/study/аисд/lab_3/natural_merge_sort.cppm",
+  "output": "/Users/ekaterinap/Desktop/study/аисд/lab_3/build/macos-debug/CMakeFiles/aisd-lab-3.dir/natural_merge_sort.cppm.o"
+},
+{
+  "directory": "/Users/ekaterinap/Desktop/study/аисд/lab_3/build/macos-debug",
+  "command": "/opt/homebrew/opt/llvm/bin/clang++  -Wall -Wconversion -Wextra -Wpedantic -g -std=gnu++23 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk @CMakeFiles/aisd-lab-3.dir/experiments.cppm.o.modmap -o CMakeFiles/aisd-lab-3.dir/experiments.cppm.o -c /Users/ekaterinap/Desktop/study/аисд/lab_3/experiments.cppm",
+  "file": "/Users/ekaterinap/Desktop/study/аисд/lab_3/experiments.cppm",
+  "output": "/Users/ekaterinap/Desktop/study/аисд/lab_3/build/macos-debug/CMakeFiles/aisd-lab-3.dir/experiments.cppm.o"
+},
+{
+  "directory": "/Users/ekaterinap/Desktop/study/аисд/lab_3/build/macos-debug",
+  "command": "/opt/homebrew/opt/llvm/bin/clang++ -I/opt/homebrew/opt/llvm/share/libc++/v1  -Wall -Wconversion -Wextra -Wpedantic -g -std=gnu++20 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk @CMakeFiles/@cmake_cxx_std.dir/opt/homebrew/opt/llvm/share/libc++/v1/std.compat.cppm.o.modmap -o CMakeFiles/@cmake_cxx_std.dir/opt/homebrew/opt/llvm/share/libc++/v1/std.compat.cppm.o -c /opt/homebrew/opt/llvm/share/libc++/v1/std.compat.cppm",
+  "file": "/opt/homebrew/opt/llvm/share/libc++/v1/std.compat.cppm",
+  "output": "/Users/ekaterinap/Desktop/study/аисд/lab_3/build/macos-debug/CMakeFiles/@cmake_cxx_std.dir/opt/homebrew/opt/llvm/share/libc++/v1/std.compat.cppm.o"
+},
+{
+  "directory": "/Users/ekaterinap/Desktop/study/аисд/lab_3/build/macos-debug",
+  "command": "/opt/homebrew/opt/llvm/bin/clang++ -I/opt/homebrew/opt/llvm/share/libc++/v1  -Wall -Wconversion -Wextra -Wpedantic -g -std=gnu++20 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk @CMakeFiles/@cmake_cxx_std.dir/opt/homebrew/opt/llvm/share/libc++/v1/std.cppm.o.modmap -o CMakeFiles/@cmake_cxx_std.dir/opt/homebrew/opt/llvm/share/libc++/v1/std.cppm.o -c /opt/homebrew/opt/llvm/share/libc++/v1/std.cppm",
+  "file": "/opt/homebrew/opt/llvm/share/libc++/v1/std.cppm",
+  "output": "/Users/ekaterinap/Desktop/study/аисд/lab_3/build/macos-debug/CMakeFiles/@cmake_cxx_std.dir/opt/homebrew/opt/llvm/share/libc++/v1/std.cppm.o"
+},
+{
+  "directory": "/Users/ekaterinap/Desktop/study/аисд/lab_3/build/macos-debug",
+  "command": "/opt/homebrew/opt/llvm/bin/clang++ -I/opt/homebrew/opt/llvm/share/libc++/v1  -Wall -Wconversion -Wextra -Wpedantic -g -std=gnu++23 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk @CMakeFiles/@cmake_cxx_std@synth_0.dir/db82160d7dfe.bmi.modmap -o CMakeFiles/@cmake_cxx_std@synth_0.dir/db82160d7dfe.bmi --precompile /opt/homebrew/opt/llvm/share/libc++/v1/std.compat.cppm",
+  "file": "/opt/homebrew/opt/llvm/share/libc++/v1/std.compat.cppm",
+  "output": "/Users/ekaterinap/Desktop/study/аисд/lab_3/build/macos-debug/CMakeFiles/@cmake_cxx_std@synth_0.dir/db82160d7dfe.bmi"
+},
+{
+  "directory": "/Users/ekaterinap/Desktop/study/аисд/lab_3/build/macos-debug",
+  "command": "/opt/homebrew/opt/llvm/bin/clang++ -I/opt/homebrew/opt/llvm/share/libc++/v1  -Wall -Wconversion -Wextra -Wpedantic -g -std=gnu++23 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk @CMakeFiles/@cmake_cxx_std@synth_0.dir/e887058ab83a.bmi.modmap -o CMakeFiles/@cmake_cxx_std@synth_0.dir/e887058ab83a.bmi --precompile /opt/homebrew/opt/llvm/share/libc++/v1/std.cppm",
+  "file": "/opt/homebrew/opt/llvm/share/libc++/v1/std.cppm",
+  "output": "/Users/ekaterinap/Desktop/study/аисд/lab_3/build/macos-debug/CMakeFiles/@cmake_cxx_std@synth_0.dir/e887058ab83a.bmi"
+}
+]

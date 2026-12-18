@@ -1,0 +1,131 @@
+{
+	"modules" : 
+	{
+		"experiments" : 
+		{
+			"bmi" : "/Users/ekaterinap/Desktop/study/\u0430\u0438\u0441\u0434/lab_3/build/macos-release/CMakeFiles/aisd-lab-3.dir/experiments.pcm",
+			"is-private" : false
+		},
+		"insertion_sort" : 
+		{
+			"bmi" : "/Users/ekaterinap/Desktop/study/\u0430\u0438\u0441\u0434/lab_3/build/macos-release/CMakeFiles/aisd-lab-3.dir/insertion_sort.pcm",
+			"is-private" : false
+		},
+		"linked_list" : 
+		{
+			"bmi" : "/Users/ekaterinap/Desktop/study/\u0430\u0438\u0441\u0434/lab_3/build/macos-release/CMakeFiles/aisd-lab-3.dir/linked_list.pcm",
+			"is-private" : false
+		},
+		"natural_merge_sort" : 
+		{
+			"bmi" : "/Users/ekaterinap/Desktop/study/\u0430\u0438\u0441\u0434/lab_3/build/macos-release/CMakeFiles/aisd-lab-3.dir/natural_merge_sort.pcm",
+			"is-private" : false
+		},
+		"node" : 
+		{
+			"bmi" : "/Users/ekaterinap/Desktop/study/\u0430\u0438\u0441\u0434/lab_3/build/macos-release/CMakeFiles/aisd-lab-3.dir/node.pcm",
+			"is-private" : false
+		},
+		"shaker_sort" : 
+		{
+			"bmi" : "/Users/ekaterinap/Desktop/study/\u0430\u0438\u0441\u0434/lab_3/build/macos-release/CMakeFiles/aisd-lab-3.dir/shaker_sort.pcm",
+			"is-private" : false
+		},
+		"stats" : 
+		{
+			"bmi" : "/Users/ekaterinap/Desktop/study/\u0430\u0438\u0441\u0434/lab_3/build/macos-release/CMakeFiles/aisd-lab-3.dir/stats.pcm",
+			"is-private" : false
+		}
+	},
+	"references" : 
+	{
+		"experiments" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/aisd-lab-3.dir/experiments.pcm"
+		},
+		"insertion_sort" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/aisd-lab-3.dir/insertion_sort.pcm"
+		},
+		"linked_list" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/aisd-lab-3.dir/linked_list.pcm"
+		},
+		"natural_merge_sort" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/aisd-lab-3.dir/natural_merge_sort.pcm"
+		},
+		"node" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/aisd-lab-3.dir/node.pcm"
+		},
+		"shaker_sort" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/aisd-lab-3.dir/shaker_sort.pcm"
+		},
+		"stats" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/aisd-lab-3.dir/stats.pcm"
+		},
+		"std" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/@cmake_cxx_std@synth_0.dir/e887058ab83a.bmi"
+		},
+		"std.compat" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/@cmake_cxx_std@synth_0.dir/db82160d7dfe.bmi"
+		}
+	},
+	"usages" : 
+	{
+		"experiments" : 
+		[
+			"insertion_sort",
+			"linked_list",
+			"natural_merge_sort",
+			"node",
+			"shaker_sort",
+			"stats",
+			"std"
+		],
+		"insertion_sort" : 
+		[
+			"linked_list",
+			"node",
+			"stats",
+			"std"
+		],
+		"linked_list" : 
+		[
+			"node",
+			"std"
+		],
+		"natural_merge_sort" : 
+		[
+			"stats",
+			"std"
+		],
+		"shaker_sort" : 
+		[
+			"stats",
+			"std"
+		],
+		"stats" : 
+		[
+			"std"
+		],
+		"std.compat" : 
+		[
+			"std"
+		]
+	}
+}

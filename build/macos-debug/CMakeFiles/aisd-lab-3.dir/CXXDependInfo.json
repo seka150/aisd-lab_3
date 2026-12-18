@@ -1,0 +1,151 @@
+{
+	"bmi-installation" : null,
+	"compiler-frontend-variant" : "GNU",
+	"compiler-id" : "Clang",
+	"compiler-simulate-id" : "",
+	"config" : "Debug",
+	"cxx-modules" : 
+	{
+		"CMakeFiles/aisd-lab-3.dir/experiments.cppm.o" : 
+		{
+			"bmi-only" : false,
+			"compile-features" : 
+			[
+				"cxx_std_23"
+			],
+			"compile-options" : [],
+			"definitions" : [],
+			"destination" : null,
+			"include-directories" : [],
+			"name" : "CXX_MODULES",
+			"relative-directory" : "",
+			"source" : "/Users/ekaterinap/Desktop/study/\u0430\u0438\u0441\u0434/lab_3/experiments.cppm",
+			"type" : "CXX_MODULES",
+			"visibility" : "PUBLIC"
+		},
+		"CMakeFiles/aisd-lab-3.dir/insertion_sort.cppm.o" : 
+		{
+			"bmi-only" : false,
+			"compile-features" : 
+			[
+				"cxx_std_23"
+			],
+			"compile-options" : [],
+			"definitions" : [],
+			"destination" : null,
+			"include-directories" : [],
+			"name" : "CXX_MODULES",
+			"relative-directory" : "",
+			"source" : "/Users/ekaterinap/Desktop/study/\u0430\u0438\u0441\u0434/lab_3/insertion_sort.cppm",
+			"type" : "CXX_MODULES",
+			"visibility" : "PUBLIC"
+		},
+		"CMakeFiles/aisd-lab-3.dir/linked_list.cppm.o" : 
+		{
+			"bmi-only" : false,
+			"compile-features" : 
+			[
+				"cxx_std_23"
+			],
+			"compile-options" : [],
+			"definitions" : [],
+			"destination" : null,
+			"include-directories" : [],
+			"name" : "CXX_MODULES",
+			"relative-directory" : "",
+			"source" : "/Users/ekaterinap/Desktop/study/\u0430\u0438\u0441\u0434/lab_3/linked_list.cppm",
+			"type" : "CXX_MODULES",
+			"visibility" : "PUBLIC"
+		},
+		"CMakeFiles/aisd-lab-3.dir/natural_merge_sort.cppm.o" : 
+		{
+			"bmi-only" : false,
+			"compile-features" : 
+			[
+				"cxx_std_23"
+			],
+			"compile-options" : [],
+			"definitions" : [],
+			"destination" : null,
+			"include-directories" : [],
+			"name" : "CXX_MODULES",
+			"relative-directory" : "",
+			"source" : "/Users/ekaterinap/Desktop/study/\u0430\u0438\u0441\u0434/lab_3/natural_merge_sort.cppm",
+			"type" : "CXX_MODULES",
+			"visibility" : "PUBLIC"
+		},
+		"CMakeFiles/aisd-lab-3.dir/node.cppm.o" : 
+		{
+			"bmi-only" : false,
+			"compile-features" : 
+			[
+				"cxx_std_23"
+			],
+			"compile-options" : [],
+			"definitions" : [],
+			"destination" : null,
+			"include-directories" : [],
+			"name" : "CXX_MODULES",
+			"relative-directory" : "",
+			"source" : "/Users/ekaterinap/Desktop/study/\u0430\u0438\u0441\u0434/lab_3/node.cppm",
+			"type" : "CXX_MODULES",
+			"visibility" : "PUBLIC"
+		},
+		"CMakeFiles/aisd-lab-3.dir/shaker_sort.cppm.o" : 
+		{
+			"bmi-only" : false,
+			"compile-features" : 
+			[
+				"cxx_std_23"
+			],
+			"compile-options" : [],
+			"definitions" : [],
+			"destination" : null,
+			"include-directories" : [],
+			"name" : "CXX_MODULES",
+			"relative-directory" : "",
+			"source" : "/Users/ekaterinap/Desktop/study/\u0430\u0438\u0441\u0434/lab_3/shaker_sort.cppm",
+			"type" : "CXX_MODULES",
+			"visibility" : "PUBLIC"
+		},
+		"CMakeFiles/aisd-lab-3.dir/stats.cppm.o" : 
+		{
+			"bmi-only" : false,
+			"compile-features" : 
+			[
+				"cxx_std_23"
+			],
+			"compile-options" : [],
+			"definitions" : [],
+			"destination" : null,
+			"include-directories" : [],
+			"name" : "CXX_MODULES",
+			"relative-directory" : "",
+			"source" : "/Users/ekaterinap/Desktop/study/\u0430\u0438\u0441\u0434/lab_3/stats.cppm",
+			"type" : "CXX_MODULES",
+			"visibility" : "PUBLIC"
+		}
+	},
+	"database-info" : null,
+	"dir-cur-bld" : "/Users/ekaterinap/Desktop/study/\u0430\u0438\u0441\u0434/lab_3/build/macos-debug",
+	"dir-cur-src" : "/Users/ekaterinap/Desktop/study/\u0430\u0438\u0441\u0434/lab_3",
+	"dir-top-bld" : "/Users/ekaterinap/Desktop/study/\u0430\u0438\u0441\u0434/lab_3/build/macos-debug",
+	"dir-top-src" : "/Users/ekaterinap/Desktop/study/\u0430\u0438\u0441\u0434/lab_3",
+	"exports" : [],
+	"forward-modules-from-target-dirs" : [],
+	"include-dirs" : [],
+	"language" : "CXX",
+	"linked-target-dirs" : 
+	[
+		"/Users/ekaterinap/Desktop/study/\u0430\u0438\u0441\u0434/lab_3/build/macos-debug/CMakeFiles/@cmake_cxx_std@synth_0.dir"
+	],
+	"module-dir" : "/Users/ekaterinap/Desktop/study/\u0430\u0438\u0441\u0434/lab_3/build/macos-debug/CMakeFiles/aisd-lab-3.dir",
+	"sources" : 
+	{
+		"CMakeFiles/aisd-lab-3.dir/main.cpp.o" : 
+		{
+			"language" : "CXX",
+			"source" : "/Users/ekaterinap/Desktop/study/\u0430\u0438\u0441\u0434/lab_3/main.cpp"
+		}
+	}
+}

@@ -1,0 +1,5 @@
+/Users/ekaterinap/Desktop/study/аисд/lab_3/build/macos-release/CMakeFiles/aisd-lab-3.dir
+/Users/ekaterinap/Desktop/study/аисд/lab_3/build/macos-release/CMakeFiles/edit_cache.dir
+/Users/ekaterinap/Desktop/study/аисд/lab_3/build/macos-release/CMakeFiles/rebuild_cache.dir
+/Users/ekaterinap/Desktop/study/аисд/lab_3/build/macos-release/CMakeFiles/@cmake_cxx_std.dir
+/Users/ekaterinap/Desktop/study/аисд/lab_3/build/macos-release/CMakeFiles/@cmake_cxx_std@synth_0.dir

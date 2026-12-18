@@ -1,0 +1,29 @@
+{
+  "revision": 0,
+  "rules": [
+    {
+      "primary-output": "CMakeFiles/aisd-lab-3.dir/main.cpp.o",
+      "requires": [
+        {
+          "logical-name": "std"
+        },
+        {
+          "logical-name": "stats"
+        },
+        {
+          "logical-name": "insertion_sort"
+        },
+        {
+          "logical-name": "shaker_sort"
+        },
+        {
+          "logical-name": "natural_merge_sort"
+        },
+        {
+          "logical-name": "experiments"
+        }
+      ]
+    }
+  ],
+  "version": 1
+}

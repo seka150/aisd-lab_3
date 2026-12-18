@@ -1,0 +1,2 @@
+-x c++-module
+-fmodule-output="CMakeFiles/aisd-lab-3.dir/node.pcm"

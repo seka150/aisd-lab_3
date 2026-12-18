@@ -1,0 +1,35 @@
+{
+	"modules" : 
+	{
+		"std" : 
+		{
+			"bmi" : "CMakeFiles/@cmake_cxx_std@synth_0.dir/e887058ab83a.bmi",
+			"is-private" : false
+		},
+		"std.compat" : 
+		{
+			"bmi" : "CMakeFiles/@cmake_cxx_std@synth_0.dir/db82160d7dfe.bmi",
+			"is-private" : false
+		}
+	},
+	"references" : 
+	{
+		"std" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/@cmake_cxx_std@synth_0.dir/e887058ab83a.bmi"
+		},
+		"std.compat" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/@cmake_cxx_std@synth_0.dir/db82160d7dfe.bmi"
+		}
+	},
+	"usages" : 
+	{
+		"std.compat" : 
+		[
+			"std"
+		]
+	}
+}

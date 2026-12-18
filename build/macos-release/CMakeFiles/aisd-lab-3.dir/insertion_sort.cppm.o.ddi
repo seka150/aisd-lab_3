@@ -1,0 +1,30 @@
+{
+  "revision": 0,
+  "rules": [
+    {
+      "primary-output": "CMakeFiles/aisd-lab-3.dir/insertion_sort.cppm.o",
+      "provides": [
+        {
+          "is-interface": true,
+          "logical-name": "insertion_sort",
+          "source-path": "/Users/ekaterinap/Desktop/study/аисд/lab_3/insertion_sort.cppm"
+        }
+      ],
+      "requires": [
+        {
+          "logical-name": "std"
+        },
+        {
+          "logical-name": "stats"
+        },
+        {
+          "logical-name": "linked_list"
+        },
+        {
+          "logical-name": "node"
+        }
+      ]
+    }
+  ],
+  "version": 1
+}

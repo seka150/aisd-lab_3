@@ -1,0 +1,24 @@
+{
+  "revision": 0,
+  "rules": [
+    {
+      "primary-output": "CMakeFiles/aisd-lab-3.dir/shaker_sort.cppm.o",
+      "provides": [
+        {
+          "is-interface": true,
+          "logical-name": "shaker_sort",
+          "source-path": "/Users/ekaterinap/Desktop/study/аисд/lab_3/shaker_sort.cppm"
+        }
+      ],
+      "requires": [
+        {
+          "logical-name": "std"
+        },
+        {
+          "logical-name": "stats"
+        }
+      ]
+    }
+  ],
+  "version": 1
+}

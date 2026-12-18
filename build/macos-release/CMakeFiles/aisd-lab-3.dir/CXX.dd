@@ -1,0 +1,24 @@
+ninja_dyndep_version = 1.0
+build CMakeFiles/aisd-lab-3.dir/main.cpp.o: dyndep | CMakeFiles/@cmake_cxx_std@synth_0.dir/e887058ab83a.bmi CMakeFiles/aisd-lab-3.dir/stats.pcm CMakeFiles/aisd-lab-3.dir/insertion_sort.pcm CMakeFiles/aisd-lab-3.dir/shaker_sort.pcm CMakeFiles/aisd-lab-3.dir/natural_merge_sort.pcm CMakeFiles/aisd-lab-3.dir/experiments.pcm
+
+build CMakeFiles/aisd-lab-3.dir/node.cppm.o | CMakeFiles/aisd-lab-3.dir/node.pcm: dyndep
+  restat = 1
+
+build CMakeFiles/aisd-lab-3.dir/linked_list.cppm.o | CMakeFiles/aisd-lab-3.dir/linked_list.pcm: dyndep | CMakeFiles/aisd-lab-3.dir/node.pcm CMakeFiles/@cmake_cxx_std@synth_0.dir/e887058ab83a.bmi
+  restat = 1
+
+build CMakeFiles/aisd-lab-3.dir/stats.cppm.o | CMakeFiles/aisd-lab-3.dir/stats.pcm: dyndep | CMakeFiles/@cmake_cxx_std@synth_0.dir/e887058ab83a.bmi
+  restat = 1
+
+build CMakeFiles/aisd-lab-3.dir/insertion_sort.cppm.o | CMakeFiles/aisd-lab-3.dir/insertion_sort.pcm: dyndep | CMakeFiles/@cmake_cxx_std@synth_0.dir/e887058ab83a.bmi CMakeFiles/aisd-lab-3.dir/stats.pcm CMakeFiles/aisd-lab-3.dir/linked_list.pcm CMakeFiles/aisd-lab-3.dir/node.pcm
+  restat = 1
+
+build CMakeFiles/aisd-lab-3.dir/shaker_sort.cppm.o | CMakeFiles/aisd-lab-3.dir/shaker_sort.pcm: dyndep | CMakeFiles/@cmake_cxx_std@synth_0.dir/e887058ab83a.bmi CMakeFiles/aisd-lab-3.dir/stats.pcm
+  restat = 1
+
+build CMakeFiles/aisd-lab-3.dir/natural_merge_sort.cppm.o | CMakeFiles/aisd-lab-3.dir/natural_merge_sort.pcm: dyndep | CMakeFiles/@cmake_cxx_std@synth_0.dir/e887058ab83a.bmi CMakeFiles/aisd-lab-3.dir/stats.pcm
+  restat = 1
+
+build CMakeFiles/aisd-lab-3.dir/experiments.cppm.o | CMakeFiles/aisd-lab-3.dir/experiments.pcm: dyndep | CMakeFiles/@cmake_cxx_std@synth_0.dir/e887058ab83a.bmi CMakeFiles/aisd-lab-3.dir/stats.pcm CMakeFiles/aisd-lab-3.dir/insertion_sort.pcm CMakeFiles/aisd-lab-3.dir/shaker_sort.pcm CMakeFiles/aisd-lab-3.dir/natural_merge_sort.pcm
+  restat = 1
+

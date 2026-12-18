@@ -1,0 +1,21 @@
+{
+  "revision": 0,
+  "rules": [
+    {
+      "primary-output": "CMakeFiles/aisd-lab-3.dir/stats.cppm.o",
+      "provides": [
+        {
+          "is-interface": true,
+          "logical-name": "stats",
+          "source-path": "/Users/ekaterinap/Desktop/study/аисд/lab_3/stats.cppm"
+        }
+      ],
+      "requires": [
+        {
+          "logical-name": "std"
+        }
+      ]
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"abstractTargets" : [],
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-b23a0b23c080df4d29ba.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "4.1"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "aisd-lab-3",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "@cmake_cxx_std::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-@cmake_cxx_std-Debug-b56e17f451eda07d9590.json",
+					"name" : "@cmake_cxx_std",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "@cmake_cxx_std@synth_0::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-@cmake_cxx_std@synth_0-Debug-50bb4b46fc7afc966e26.json",
+					"name" : "@cmake_cxx_std@synth_0",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "aisd-lab-3::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-aisd-lab-3-Debug-1f5c966f8c7e02c39da3.json",
+					"name" : "aisd-lab-3",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/Users/ekaterinap/Desktop/study/\u0430\u0438\u0441\u0434/lab_3/build/macos-debug",
+		"source" : "/Users/ekaterinap/Desktop/study/\u0430\u0438\u0441\u0434/lab_3"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 11
+	}
+}
